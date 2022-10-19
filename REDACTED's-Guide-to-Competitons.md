@@ -3,3 +3,5 @@
 3. Competition building interiors are warm, even if outside is not. This is mostly relevant for Duluth.
 4. Speaking from experience here: **for the love of god, stay with the group**. This is slightly less important at U of M tournaments, where one can catch a bus or the Green Line back to Avalon/GRS (and your parents are probably on pickup duty), but otherwise getting lost in another city is bad.
 5. Don't bring your Switch/laptop/whatever. The stress is not worth it. The mentors will tell you this, I'm just confirming from experience. The one situation to ignore this rule is if you want to bring a laptop to Worlds for schoolwork.
+6. Pick a group you think you can get along with, not people you know. I ended up with my sibling and their friends for Duluth 2022 and got no sleep, along with fighting with my room mates. For Worlds I roomed with Yours Truly™ and another programmer, and things were much calmer and nicer.
+7. Bring more snacks than you think you need.
