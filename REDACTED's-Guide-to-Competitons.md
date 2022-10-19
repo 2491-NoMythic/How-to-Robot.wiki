@@ -1,0 +1,5 @@
+1. Expect not to get much sleep, or at least have your sleep schedule disrupted. Normal hours are 5 AM to 10 PM, and that's if there's no alliance selection meeting. It gets worse for flying days to/from Worlds.
+2. Hotel eggs are good if hardboiled, egg-flavored water if scrambled. Go with cereal instead. Or waffles if you like them/are a Stranger Things fan.
+3. Competition building interiors are warm, even if outside is not. This is mostly relevant for Duluth.
+4. Speaking from experience here: **for the love of god, stay with the group**. This is slightly less important at U of M tournaments, where one can catch a bus or the Green Line back to Avalon/GRS (and your parents are probably on pickup duty), but otherwise getting lost in another city is bad.
+5. Don't bring your Switch/laptop/whatever. The stress is not worth it. The mentors will tell you this, I'm just confirming from experience. The one situation to ignore this rule is if you want to bring a laptop to Worlds for schoolwork.
