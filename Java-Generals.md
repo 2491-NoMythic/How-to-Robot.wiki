@@ -4,6 +4,6 @@ Our robot's main language is Java, an class-based object-oriented programming la
 
 Functions
 
-Loops
+[Loops](Loops)
 
 Variable Types
