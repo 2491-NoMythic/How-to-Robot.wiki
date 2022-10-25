@@ -2,6 +2,6 @@ Welcome to the Official NoMythic Code Documentation! Here you will find informat
 
 [Java Generals](Java-Generals)
 
-[NoMythic Formatting](NoMythic-Formatting)
+[Robot Specifics](Robot-Specifics)
 
 [The Randomness](The-Randomness)
