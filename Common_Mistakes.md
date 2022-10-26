@@ -22,7 +22,7 @@ This can come from a multiple of errors, but usually VSCode will tell you where 
 
 > Is the code right but the computer does not understand what you put in?
 
-This is usually an import or library issue, fixable by checking your vendor libraries (look at [Robot Specifics](Robot_Specifics)).
+This is usually an import or library issue, fixable by checking your vendor libraries (look at [Robot Specifics](https://github.com/2491-NoMythic/How-to-Robot/wiki/Robot-Specifics)).
 
 >Did your computer die?
 
