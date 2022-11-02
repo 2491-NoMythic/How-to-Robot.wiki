@@ -5,7 +5,7 @@ _Use underscores instead of ctrl+i_
 
 **Use Asterisks instead of ctrl+b**
 
-♪ I figured out how to use alttext!
+♪ I figured out how to use alttext! ÷ §
 
 # Who We Are
 
