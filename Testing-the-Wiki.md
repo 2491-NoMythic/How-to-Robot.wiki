@@ -3,7 +3,7 @@ If you are reading this, hi! You found us. There isn't anything important here, 
 
 _Use underscores instead of ctrl+i_
 
-**Use Asterisks instead of ctrl+b**
+**Use double asterisks instead of ctrl+b**
 
 ♪ I figured out how to use alttext! ÷ §
 
