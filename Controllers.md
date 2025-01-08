@@ -30,7 +30,7 @@ private double getJoystickMagnitude(int horizontalAxis, int verticalAxis) {
     return value;
 }
 ```
-<iframe src="https://www.desmos.com/calculator/mt1txe7ywn?embed" width="500" height="500" style={{border: '1px solid purple'}} frameborder="0"></iframe>
+[https://www.desmos.com/calculator/mt1txe7ywn?embed](https://www.desmos.com/calculator/mt1txe7ywn?embed)
 
 ## Squared inputs and Deadbanding
-<iframe src="https://www.desmos.com/calculator/sdnanco2ol?embed" width="500" height="500" style={{border: '1px solid purple'}} frameborder="0"></iframe> 
+[https://www.desmos.com/calculator/sdnanco2ol?embed](https://www.desmos.com/calculator/sdnanco2ol?embed)
