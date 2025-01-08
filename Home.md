@@ -1,9 +1,17 @@
 Welcome to the Official NoMythic Code Documentation! Here you will find information and documentation of our robots, general robot code, more specific robot code, and more importantly, tips, anecdotes, and tidbits from your past programmers.
+[]() 
 
-[Common Mistakes](Common-Mistakes) 
+[NoMythic Formatting](NoMythic-Formatting) 
 
-[PID Tuning](PID-Tuning)
+[]() 
 
-[Swerve Drive](Swerve-Drive)
+[Common Mistakes](Common Mistakes) 
 
-[The Randomness](The-Randomness)
+[Controllers](Controllers) 
+
+[PID Tuning](PID Tuning)
+
+
+[Swerve Drive](Swerve Drive)
+
+[The Randomness](The Randomness)
