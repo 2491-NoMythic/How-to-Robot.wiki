@@ -1,7 +1,6 @@
 Welcome to the Official NoMythic Code Documentation! Here you will find information and documentation of our robots, general robot code, more specific robot code, and more importantly, tips, anecdotes, and tidbits from your past programmers.
 []() 
 
-[NoMythic Formatting](NoMythic-Formatting) 
 
 []() 
 
@@ -9,10 +8,12 @@ Welcome to the Official NoMythic Code Documentation! Here you will find informat
 
 [Controllers](Controllers) 
 
-[PID Tuning](PID Tuning)
+[NoMythic Formatting](NoMythic-Formatting) 
 
-[Swerve Constants](Swerve Constants) 
+[PID Tuning](PID-Tuning)
 
-[Swerve Drive](Swerve Drive)
+[Swerve Constants](Swerve-Constants) 
 
-[The Randomness](The Randomness)
+[Swerve Drive](Swerve-Drive)
+
+[The Randomness](The-Randomness)
