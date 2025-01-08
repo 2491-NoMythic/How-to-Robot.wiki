@@ -5,12 +5,13 @@ Welcome to the Official NoMythic Code Documentation! Here you will find informat
 
 []() 
 
-[Common Mistakes](Common Mistakes) 
+[Common Mistakes](Common-Mistakes) 
 
 [Controllers](Controllers) 
 
 [PID Tuning](PID Tuning)
 
+[Swerve Constants](Swerve Constants) 
 
 [Swerve Drive](Swerve Drive)
 
