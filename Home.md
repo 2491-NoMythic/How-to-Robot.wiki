@@ -2,7 +2,7 @@ Welcome to the Official NoMythic Code Documentation! Here you will find informat
 []() 
 
 
-[]() 
+
 
 [Common Mistakes](Common-Mistakes) 
 
@@ -12,8 +12,12 @@ Welcome to the Official NoMythic Code Documentation! Here you will find informat
 
 [PID Tuning](PID-Tuning)
 
+[REDACTED'S Guide To Competitions](REDACTED'S-Guide-To-Competitions]) 
+
 [Swerve Constants](Swerve-Constants) 
 
 [Swerve Drive](Swerve-Drive)
+
+[Testing The Wiki](Testing-The-Wiki) 
 
 [The Randomness](The-Randomness)
