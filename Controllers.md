@@ -16,7 +16,7 @@ private double getJoystickDegrees(int horizontalAxis, int verticalAxis) {
     return Math.toDegrees(Math.atan2(xAxis, yAxis));
 }
 ```
-<iframe src="https://www.desmos.com/calculator/s0q0qcbd08?embed" width="500" height="500" style={{border: '1px solid purple'}} frameborder="0"></iframe>
+[https://www.desmos.com/calculator/s0q0qcbd08?embed](https://www.desmos.com/calculator/s0q0qcbd08?embed)
 
 ## Magnitude
 The magnitude is the distance a joystick is from the center.
