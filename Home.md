@@ -4,8 +4,6 @@ Welcome to the Official NoMythic Code Documentation! Here you will find informat
 
 [Controllers](Controllers) 
 
-[NoMythic Formatting](NoMythic-Formatting) 
-
 [PID Tuning](PID-Tuning)
 
 [Swerve Constants](Swerve-Constants) 
